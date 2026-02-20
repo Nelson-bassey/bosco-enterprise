@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechNova | Best Gadget Shop in Calabar, Nigeria</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="assets/phone 9.jpg" type="image/x-icon">
+    
+    <!-- SEO META TAGS -->
+    <meta name="description" content="Buy authentic gadgets, iPhones, Laptops & Kids Tablets in Calabar. Fast WhatsApp delivery. Best prices in Nigeria. Visit our store on Marian Road.">
+    <meta name="keywords" content="TechNova, Gadget Shop Calabar, Buy iPhone Nigeria, Laptops Calabar, Kids Tablets, WhatsApp Shopping, Tech Store Cross River">
+    <meta name="author" content="TechNova">
+    <meta name="robots" content="index, follow">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="TechNova | Premium Gadgets in Calabar">
+    <meta property="og:description" content="Authentic gadgets with warranty. Fast delivery within Cross River State.">
+    <meta property="og:image" content="https://picsum.photos/seed/calabartech/1200/630">
+    <meta property="og:url" content="https://technova.ng">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "TechNova Gadgets",
+      "image": "https://picsum.photos/seed/calabartech/1200/630",
+      "telephone": "+234 812 345 6789",
+      "email": "sales@technova.ng",
+      "address": { "@type": "PostalAddress", "streetAddress": "12 Marian Road", "addressLocality": "Calabar", "addressRegion": "Cross River State", "addressCountry": "NG" },
+      "openingHoursSpecification": { "@type": "OpeningHoursSpecification", "dayOfWeek": [ "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday" ], "opens": "09:00", "closes": "18:00" },
+      "priceRange": "₦₦"
+    }
+    </script>
+
+</head>
+<body>
+
+    <!-- PRELOADER -->
+    <div id="preloader">
+        <svg class="preloader-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect>
+            <rect x="9" y="9" width="6" height="6"></rect>
+            <line x1="9" y1="1" x2="9" y2="4"></line>
+            <line x1="15" y1="1" x2="15" y2="4"></line>
+            <line x1="9" y1="20" x2="9" y2="23"></line>
+            <line x1="15" y1="20" x2="15" y2="23"></line>
+            <line x1="20" y1="9" x2="23" y2="9"></line>
+            <line x1="20" y1="14" x2="23" y2="14"></line>
+            <line x1="1" y1="9" x2="4" y2="9"></line>
+            <line x1="1" y1="14" x2="4" y2="14"></line>
+        </svg>
+        <div class="loading-text">TECHNOVA</div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="navbar">
+            <button class="hamburger" onclick="toggleMenu()">
+                <span></span><span></span><span></span>
+            </button>
+            <a href="#" class="logo" onclick="switchPage('home')">
+                <svg class="icon icon-lg" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect><rect x="9" y="9" width="6" height="6"></rect><line x1="9" y1="1" x2="9" y2="4"></line><line x1="15" y1="1" x2="15" y2="4"></line><line x1="9" y1="20" x2="9" y2="23"></line><line x1="15" y1="20" x2="15" y2="23"></line><line x1="20" y1="9" x2="23" y2="9"></line><line x1="20" y1="14" x2="23" y2="14"></line><line x1="1" y1="9" x2="4" y2="9"></line><line x1="1" y1="14" x2="4" y2="14"></line></svg>
+                Tech<span>Nova</span>
+            </a>
+            <div class="search-bar"><input type="text" placeholder="Search..." id="searchInput" onkeyup="searchProducts()"><span>🔍</span></div>
+            <nav class="desktop-nav">
+                <a class="desktop-link active" onclick="switchPage('home')">Home</a>
+                <a class="desktop-link" onclick="switchPage('shop')">Shop</a>
+                <a class="desktop-link" onclick="switchPage('about')">About</a>
+                <a class="desktop-link" onclick="switchPage('contact')">Contact</a>
+                <a class="desktop-link" onclick="switchPage('cart')">Cart (<span id="headerCartCount">0</span>)</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <a class="mobile-link" onclick="toggleMenu(); switchPage('home')">Home</a>
+        <a class="mobile-link" onclick="toggleMenu(); switchPage('shop')">Shop All</a>
+        <a class="mobile-link" onclick="toggleMenu(); switchPage('about')">About Us</a>
+        <a class="mobile-link" onclick="toggleMenu(); switchPage('contact')">Contact</a>
+        <a class="mobile-link" onclick="toggleMenu(); switchPage('cart')">My Cart</a>
+    </div>
+
+    <!-- Sticky Mobile Cart Button (Floating Professional) -->
+    <button class="sticky-cart-btn" onclick="switchPage('cart')">
+        <svg class="icon icon-lg" viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+        <span class="sticky-cart-badge" id="stickyCartCount">0</span>
+    </button>
+
+    <main id="mainContent">
+        <!-- HOME PAGE -->
+        <div id="homePage">
+            <div class="hero reveal">
+                <div class="hero-text">
+                    <h1 class="hero-title" id="heroTitle">Premium Tech <br><span>in Calabar</span></h1>
+                    <p class="hero-desc" id="heroDesc">Authentic gadgets with warranty. Fast delivery within Cross River State.</p>
+                    <a onclick="switchPage('shop')" class="cta-btn">Shop Now</a>
+                </div>
+                <div class="hero-visual" id="heroSlider">
+                    <div class="slider-dots" id="sliderDots"></div>
+                </div>
+            </div>
+            <div class="category-section reveal">
+                <h2 class="section-heading">Shop by Category</h2>
+                <div class="category-grid">
+                    <div class="cat-card" onclick="switchPage('shop')"><div class="cat-name">Smartphones</div><div class="cat-img-box"><img src="https://picsum.photos/seed/phone/200/200" class="cat-img"></div></div>
+                    <div class="cat-card" onclick="switchPage('shop')"><div class="cat-name">Laptops</div><div class="cat-img-box"><img src="https://picsum.photos/seed/laptop/200/200" class="cat-img"></div></div>
+                    <div class="cat-card" onclick="switchPage('shop')"><div class="cat-name">Kids Learning</div><div class="cat-img-box"><img src="https://picsum.photos/seed/kids/200/200" class="cat-img"></div></div>
+                    <div class="cat-card" onclick="switchPage('shop')"><div class="cat-name">Gaming</div><div class="cat-img-box"><img src="https://picsum.photos/seed/game/200/200" class="cat-img"></div></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- SHOP PAGE -->
+        <div id="shopPage" style="display: none;">
+            <div class="container">
+                <div class="filters" id="categoryFilters">
+                    <button class="filter-btn active" onclick="filterProducts('All')">All</button>
+                </div>
+                <div class="product-grid" id="productGrid"></div>
+            </div>
+        </div>
+
+        <!-- ABOUT PAGE (Centered on Mobile) -->
+        <div id="aboutPage" style="display: none;">
+            <div class="about-hero reveal">
+                <h1 class="about-title">We Are TechNova</h1>
+                <p class="about-desc">Calabar's #1 destination for authentic technology. We bridge the gap between global innovation and local accessibility.</p>
+                
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <!-- TOP: Icon + Subheading -->
+                        <svg class="icon icon-xl stat-icon-svg" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>
+                        <div class="stat-title">100% Authentic</div>
+                        <!-- BOTTOM: Paragraph -->
+                        <div class="stat-text">Every gadget is tested and verified for quality assurance.</div>
+                    </div>
+                    <div class="stat-card">
+                        <!-- TOP: Icon + Subheading -->
+                        <svg class="icon icon-xl stat-icon-svg" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/><polyline points="12 18 12 12 8 14"/></svg>
+                        <div class="stat-title">Fast Delivery</div>
+                        <!-- BOTTOM: Paragraph -->
+                        <div class="stat-text">Same-day delivery available within Calabar metropolis.</div>
+                    </div>
+                    <div class="stat-card">
+                        <!-- TOP: Icon + Subheading -->
+                        <svg class="icon icon-xl stat-icon-svg" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9 8.5 8.5 0 0 1-4.7-7.6 8.38 8.38 0 0 1 .9-3.8 8.5 8.5 0 0 1 7.6-4.7 8.38 8.38 0 0 1 3.8.9 8.5 8.5 0 0 1 4.7 7.6z"/><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+                        <div class="stat-title">Best Prices</div>
+                        <!-- BOTTOM: Paragraph -->
+                        <div class="stat-text">Competitive pricing without compromising on warranty.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- CONTACT PAGE -->
+        <div id="contactPage" style="display: none;">
+            <div class="page-content reveal">
+                <h1 class="page-title">Contact Us</h1>
+                <p class="page-text">We are located in the heart of Calabar. Reach out for inquiries or custom orders.</p>
+                <div class="contact-card">
+                    <a href="https://wa.me/2348123456789" target="_blank" class="contact-btn contact-whatsapp">
+                        <svg class="icon" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        Chat on WhatsApp
+                    </a>
+                    <a href="mailto:sales@technova.ng" class="contact-btn contact-email">
+                        <svg class="icon" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                        Send an Email
+                    </a>
+                </div>
+                <div style="margin-top: 3rem;">
+                    <h3 style="color:var(--primary); margin-bottom:0.625rem;">Visit Our Store</h3>
+                    <p style="color: var(--text-sub);">12 Marian Road, Calabar, Cross River State.</p>
+                    <p style="color: var(--text-sub);">Mon - Sat: 9am - 6pm</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- CART PAGE -->
+        <div id="cartPage" style="display: none;">
+            <div class="container">
+                <div class="cart-page">
+                    <h2 style="margin-bottom: 1.5rem; color: var(--primary);">Your Cart</h2>
+                    <div id="cartItemsContainer"></div>
+                    <div id="cartSummary" style="display:none;">
+                        <div style="display:flex; justify-content:space-between; margin: 1.5rem 0; font-size: 1.2rem; font-weight: bold; color: var(--primary);">
+                            <span>Total:</span>
+                            <span id="cartTotal">₦0</span>
+                        </div>
+                        <button class="whatsapp-btn" onclick="checkoutWhatsApp()">
+                            <svg class="icon" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            <span>Checkout via WhatsApp</span>
+                        </button>
+                    </div>
+                    <div id="emptyCartContainer"></div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-col">
+                <h3>TechNova</h3>
+                <p>Your number one gadget store in Calabar. Quality devices, affordable prices, and reliable delivery.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#" onclick="switchPage('home')">Home</a></li>
+                    <li><a href="#" onclick="switchPage('shop')">Shop All</a></li>
+                    <li><a href="#" onclick="switchPage('about')">About Us</a></li>
+                    <li><a href="#" onclick="switchPage('contact')">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Contact</h3>
+                <ul>
+                    <li style="display: flex; gap: 0.5rem; align-items: center;">
+                        <svg class="icon" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                        12 Marian Road, Calabar
+                    </li>
+                    <li style="display: flex; gap: 0.5rem; align-items: center;">
+                        <svg class="icon" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        +234 812 345 6789
+                    </li>
+                    <li style="display: flex; gap: 0.5rem; align-items: center;">
+                        <svg class="icon" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                        sales@technova.ng
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2023 TechNova Gadgets. All rights reserved.
+        </div>
+    </footer>
+
+    <div id="toast">Added to cart!</div>
+    <script src="script.js"></script>
+
+</body>
+</html>
